@@ -1,0 +1,7 @@
+{
+  "connection_string": "Driver={ODBC Driver 17 for SQL Server};Server=localhost;Database=YourDatabase;UID=YourUsername;PWD=YourPassword;",
+  "connection_timeout": 30,
+  "query_timeout": 60,
+  "dbdocs_api_url": "http://localhost:8090",
+  "database_name": "ats"
+}
